@@ -3,340 +3,246 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Nícolas P. L. Gonçalves | Desenvolvedor Fullstack</title>
-  <meta name="description" content="Nícolas Pereira Lucas Gonçalves — Desenvolvedor Fullstack em Sarandi-PR. Automação de processos, integração de sistemas, ERP sob medida, BI e IA aplicada. Peça um orçamento.">
-  <meta name="theme-color" content="#07090f">
+  <title>Portfólio NicolasPLG | Desenvolvedor Fullstack</title>
+  <meta name="description" content="Portfólio de Nícolas Pereira Lucas Gonçalves (NicolasPLG), desenvolvedor fullstack em Sarandi-PR: ERP, DRE e financeiro, automação, integrações e IA aplicada.">
+  <link rel="canonical" href="https://portfolio-nicolasplg.vercel.app/">
+  <meta property="og:url" content="https://portfolio-nicolasplg.vercel.app/">
+  <meta name="theme-color" content="#eef1f6">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Nícolas P. L. Gonçalves | Desenvolvedor Fullstack">
+  <meta property="og:title" content="Portfólio NicolasPLG | Desenvolvedor Fullstack">
   <meta property="og:description" content="Sistemas que resolvem a operação: ERP, financeiro, automação e integrações com IA.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307090f'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='28' fill='%2334d399'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f1b33'/%3E%3Crect x='14' y='30' width='9' height='20' fill='%23ffffff'/%3E%3Crect x='28' y='14' width='9' height='36' fill='%23e8a020'/%3E%3Crect x='42' y='24' width='9' height='26' fill='%23ffffff'/%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <script>document.documentElement.classList.add('js');</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 
   <style>
     :root {
-      --bg: #07090f;
-      --bg-2: #0b0f19;
-      --surface: #0f1420;
-      --surface-2: #141b2a;
-      --line: #1e2636;
-      --line-2: #2a3448;
-      --text: #e6eaf2;
-      --muted: #8b95a9;
-      --dim: #5d6779;
-      --accent: #34d399;   /* emerald */
-      --accent-2: #60a5fa; /* blue */
-      --accent-ink: #052e1f;
-      --radius: 14px;
-      --mono: 'JetBrains Mono', ui-monospace, monospace;
-      --display: 'Space Grotesk', system-ui, sans-serif;
+      --bg: #eef1f6; --surface: #ffffff; --soft: #f6f8fb; --line: #d5dce8;
+      --ink: #0f1b33; --muted: #4f5b73; --blue: #2347c5; --blue-d: #1a369a;
+      --amber: #e8a020; --green: #1e7f5c; --red: #b23b3b;
+      --display: 'Bricolage Grotesque', system-ui, sans-serif;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
-    body {
-      background: var(--bg); color: var(--text);
-      font: 16px/1.65 'Inter', system-ui, sans-serif;
-      overflow-x: hidden; -webkit-font-smoothing: antialiased;
-    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; -webkit-text-size-adjust: 100%; }
+    body { background: var(--bg); color: var(--ink); font: 16px/1.6 'IBM Plex Sans', system-ui, sans-serif; overflow-x: hidden; }
     a { color: inherit; }
-    ::selection { background: var(--accent); color: var(--accent-ink); }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
-
-    /* fundo: grade sutil + brilho */
-    .bg-fx { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
-    .bg-fx::before {
-      content: ""; position: absolute; inset: 0;
-      background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
-      background-size: 56px 56px; opacity: .35;
-      mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 75%);
-      -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 75%);
-    }
-    .bg-fx::after {
-      content: ""; position: absolute; top: -30vh; left: 50%; width: 90vw; height: 70vh; transform: translateX(-50%);
-      background: radial-gradient(closest-side, rgba(52,211,153,.13), rgba(96,165,250,.06) 55%, transparent);
-      filter: blur(20px);
-    }
-
+    :focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+    ::selection { background: var(--blue); color: #fff; }
     .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-    @media (max-width: 480px) { .container { padding: 0 16px; } }
 
-    /* ---------- NAV ---------- */
-    header.top {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(7,9,15,.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid transparent; transition: border-color .3s;
-    }
-    header.top.scrolled { border-bottom-color: var(--line); }
-    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
-    .brand { font-family: var(--mono); font-weight: 500; font-size: 14px; text-decoration: none; color: var(--text); white-space: nowrap; }
-    .brand b { color: var(--accent); font-weight: 500; }
+    header.top { position: sticky; top: 0; z-index: 50; background: var(--ink); color: #fff; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
+    .brand { font: 700 19px var(--display); text-decoration: none; color: #fff; white-space: nowrap; }
+    .brand b { color: var(--amber); }
     .nav-links { display: flex; gap: 2px; align-items: center; }
-    .nav-links a {
-      text-decoration: none; color: var(--muted); font-size: 14px; padding: 8px 12px; border-radius: 8px; transition: .2s;
-    }
-    .nav-links a:hover { color: var(--text); background: var(--surface); }
-    .lang-toggle {
-      margin-left: 8px; font: 500 12px var(--mono); color: var(--text); cursor: pointer;
-      background: var(--surface); border: 1px solid var(--line-2); border-radius: 8px; padding: 7px 10px; transition: .2s;
-    }
-    .lang-toggle:hover { border-color: var(--accent); color: var(--accent); }
-    @media (max-width: 720px) { .nav-links a.opt { display: none; } }
-    @media (max-width: 420px) { .nav-links a { padding: 8px 8px; font-size: 13px; } }
+    .nav-links a { text-decoration: none; color: #c3cbe0; font-size: 14px; padding: 8px 11px; border-radius: 6px; }
+    .nav-links a:hover { color: #fff; background: rgba(255,255,255,.1); }
+    .lang-toggle { margin-left: 6px; font: 600 12px 'IBM Plex Sans'; color: #fff; background: transparent; border: 1px solid #4a5878; border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+    .lang-toggle:hover { border-color: var(--amber); }
+    @media (max-width: 760px) { .nav-links a.opt { display: none; } }
+    @media (max-width: 420px) { .container { padding: 0 16px; } .nav-links a { padding: 8px 5px; font-size: 13px; } .brand { font-size: 17px; } .lang-toggle { margin-left: 2px; padding: 5px 8px; } }
 
-    /* ---------- HERO ---------- */
-    .hero { padding: 96px 0 72px; }
-    .status {
-      display: inline-flex; align-items: center; gap: 10px; font: 500 13px var(--mono); color: var(--muted);
-      padding: 6px 12px 6px 10px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--bg-2);
-    }
-    .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 0 rgba(52,211,153,.6); animation: pulse 2s infinite; }
-    @keyframes pulse { 70% { box-shadow: 0 0 0 8px rgba(52,211,153,0); } 100% { box-shadow: 0 0 0 0 rgba(52,211,153,0); } }
-    .hero h1 {
-      font-family: var(--display); font-weight: 700; letter-spacing: -0.035em; line-height: 1.02;
-      font-size: clamp(40px, 7.2vw, 84px); margin: 28px 0 24px; max-width: 14ch;
-    }
-    .hero h1 .grad {
-      background: linear-gradient(100deg, var(--accent), var(--accent-2));
-      -webkit-background-clip: text; background-clip: text; color: transparent;
-    }
-    .lead { font-size: clamp(17px, 2.2vw, 20px); color: var(--muted); max-width: 640px; }
-    .lead strong { color: var(--text); font-weight: 500; }
-    .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
-    .btn {
-      display: inline-flex; align-items: center; gap: 8px; text-decoration: none; cursor: pointer;
-      font: 600 15px 'Inter', sans-serif; padding: 12px 20px; border-radius: 10px; transition: .2s; border: 1px solid transparent;
-    }
+    .hero { padding: 56px 0 48px; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 44px; align-items: center; }
+    .hero-grid > * { min-width: 0; }
+    .status { display: inline-flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--muted); }
+    .pulse { flex: none; width: 9px; height: 9px; margin-top: 7px; border-radius: 50%; background: var(--green); }
+    .hero h1 { font: 700 clamp(36px, 5.6vw, 62px)/1.04 var(--display); letter-spacing: -0.02em; margin: 18px 0 20px; }
+    .lead { font-size: 18px; color: var(--muted); max-width: 56ch; }
+    .lead strong { color: var(--ink); font-weight: 600; }
+    .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; cursor: pointer; font: 600 15px 'IBM Plex Sans'; padding: 11px 18px; border-radius: 8px; border: 1px solid transparent; transition: background .15s; }
     .btn svg { width: 17px; height: 17px; }
-    .btn-primary { background: var(--accent); color: var(--accent-ink); }
-    .btn-primary:hover { background: #6ee7b7; transform: translateY(-2px); }
-    .btn-ghost { border-color: var(--line-2); color: var(--text); background: var(--bg-2); }
-    .btn-ghost:hover { border-color: var(--muted); transform: translateY(-2px); }
+    .btn-primary { background: var(--blue); color: #fff; }
+    .btn-primary:hover { background: var(--blue-d); }
+    .btn-ghost { border-color: #b4bfd4; background: var(--surface); }
+    .btn-ghost:hover { border-color: var(--ink); }
 
-    .facts {
-      display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 72px;
-      border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); overflow: hidden;
-    }
-    .fact { padding: 22px 24px; border-right: 1px solid var(--line); }
-    .fact:last-child { border-right: 0; }
-    .fact .k { font: 500 12px var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .08em; }
-    .fact .v { font-family: var(--display); font-size: 20px; font-weight: 500; margin-top: 6px; line-height: 1.3; }
-    @media (max-width: 860px) {
+    /* janela de exemplo */
+    .win { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 24px 50px -28px rgba(15,27,51,.45); overflow: hidden; }
+    .tabs { display: flex; background: var(--soft); border-bottom: 1px solid var(--line); }
+    .tab { flex: 1; min-width: 0; font: 500 14px 'IBM Plex Sans'; color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; padding: 12px 6px 9px; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--ink); background: var(--surface); border-bottom-color: var(--amber); font-weight: 600; }
+    .panel { padding: 20px; min-height: 290px; font-variant-numeric: tabular-nums; }
+    .panel[hidden] { display: none; }
+    .panel-title { font: 700 17px var(--display); }
+    .panel-note { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+    .dre { display: grid; gap: 9px; }
+    .dre div { display: grid; grid-template-columns: 112px 1fr 76px; gap: 10px; align-items: center; font-size: 13px; }
+    .dre i { display: block; height: 18px; background: var(--soft); position: relative; border-radius: 3px; }
+    .dre i::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--x); width: var(--w); background: var(--c); border-radius: 3px; }
+    .dre b { text-align: right; font-weight: 600; }
+    .kan { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .kan h4 { font-size: 13px; margin-bottom: 8px; }
+    .kan div { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 9px; }
+    .kan p { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--blue); border-radius: 5px; padding: 7px 8px; font-size: 12px; line-height: 1.35; margin-bottom: 6px; }
+    .kan p.w { border-left-color: var(--amber); } .kan p.g { border-left-color: var(--green); }
+    .pdv table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .pdv td { padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .pdv td:last-child { text-align: right; }
+    .pdv .total td { font: 700 22px var(--display); border-bottom: 0; }
+    .offline { margin-top: 10px; background: #fdf1da; border-radius: 6px; padding: 9px 11px; font-size: 13px; }
+
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .fact .k { font-size: 13px; color: var(--muted); }
+    .fact .v { font: 500 18px/1.3 var(--display); margin-top: 3px; }
+
+    section.block { padding: 56px 0; }
+    section.block:nth-of-type(even) { background: var(--surface); }
+    .sec-head { margin-bottom: 14px; }
+    .sec-title { font: 700 clamp(27px, 3.6vw, 38px)/1.15 var(--display); letter-spacing: -0.015em; }
+    .sec-sub { color: var(--muted); max-width: 68ch; }
+    .sec-head + .sec-sub { margin-bottom: 28px; }
+    .sec-head:not(:has(+ .sec-sub)) { margin-bottom: 28px; }
+    .p-icon { color: var(--blue); } .p-icon svg { width: 24px; height: 24px; }
+
+    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    .service { background: var(--surface); padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+    .service h3 { font: 700 20px/1.25 var(--display); }
+    .pain { font-size: 14px; border-left: 3px solid var(--amber); padding-left: 10px; }
+    .service p { color: var(--muted); font-size: 15px; flex: 1; }
+    .flow { margin-top: 28px; }
+    .flow-title { font-weight: 600; margin-bottom: 12px; }
+    .flow-steps { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .step { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; font-size: 14px; }
+    .step svg { width: 16px; height: 16px; color: var(--blue); }
+    .step.alt svg { color: var(--amber); }
+    .flow-arrow { color: var(--muted); }
+
+    .results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .result { border-top: 3px solid var(--ink); padding-top: 16px; }
+    .result .big { font: 700 30px/1.15 var(--display); color: var(--blue); }
+    .result h4 { font: 700 17px var(--display); margin: 8px 0 4px; }
+    .result p { color: var(--muted); font-size: 15px; }
+    .nda { margin-top: 22px; display: flex; gap: 10px; color: var(--muted); font-size: 14px; }
+    .nda svg { width: 16px; height: 16px; flex: none; margin-top: 3px; }
+
+    .featured { display: grid; gap: 18px; }
+    .case { display: grid; grid-template-columns: 1.1fr 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    .case-main, .case-side { padding: 28px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+    .case-side { background: var(--soft); border-left: 1px solid var(--line); }
+    .case-kicker { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--blue); }
+    .case-kicker svg { width: 17px; height: 17px; flex: none; }
+    .case h3 { font: 700 26px/1.15 var(--display); }
+    .case p { color: var(--muted); }
+    .case-side h4 { font: 700 15px var(--display); }
+    .bullets { list-style: none; display: grid; gap: 8px; }
+    .bullets li { position: relative; padding-left: 17px; font-size: 15px; line-height: 1.5; }
+    .bullets li::before { content: ""; position: absolute; left: 0; top: .55em; width: 6px; height: 6px; background: var(--amber); }
+    .tags, .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag { font-size: 12.5px; color: var(--muted); background: var(--bg); border-radius: 4px; padding: 3px 8px; }
+    .links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: auto; padding-top: 6px; }
+    .link { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 14px; color: var(--blue); }
+    .link svg { width: 15px; height: 15px; }
+    .note { font-size: 13px; }
+
+    .more-title { font: 700 21px var(--display); margin: 40px 0 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 0 28px; }
+    .mini { position: relative; border-top: 1px solid var(--line); padding: 16px 0 20px; display: flex; flex-direction: column; gap: 7px; }
+    .mini-top { position: absolute; right: 0; top: 18px; display: flex; gap: 8px; color: var(--muted); }
+    .mini-top svg { width: 17px; height: 17px; }
+    .mini h5 { font: 700 17px var(--display); padding-right: 56px; }
+    .mini p { color: var(--muted); font-size: 14px; flex: 1; }
+    .mini:has(a.stretch):hover h5 { color: var(--blue); }
+    .mini a.stretch { position: absolute; inset: 0; }
+    .grid:not(.open) .mini:nth-child(n+7) { display: none; }
+    .more-btn { margin-top: 8px; }
+
+    .models { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .model { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 10px; }
+    .model.featured { border: 2px solid var(--blue); display: flex; }
+    .model .badge { align-self: flex-start; font-size: 12px; font-weight: 600; background: var(--amber); border-radius: 4px; padding: 2px 8px; }
+    .model h3 { font: 700 22px var(--display); }
+    .model p { color: var(--muted); font-size: 15px; }
+    .model .ideal { flex: 1; font-size: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+    .model .ideal > span:first-child { display: block; font-weight: 600; }
+
+    .principles { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 40px; }
+    .principle { display: grid; grid-template-columns: auto 1fr; gap: 14px; }
+    .principle h5 { font: 700 18px var(--display); }
+    .principle p { color: var(--muted); font-size: 15px; }
+
+    .stack { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 24px; }
+    .stack-col h5 { font: 700 16px var(--display); border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 6px; }
+    .stack-col ul { list-style: none; }
+    .stack-col li { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+    .stack-col li span { color: var(--muted); font-size: 13px; }
+
+    .career { display: grid; grid-template-columns: 1.5fr 1fr; gap: 44px; }
+    .career > * { min-width: 0; }
+    .job { border-left: 2px solid var(--line); padding: 0 0 30px 22px; position: relative; }
+    .job::before { content: ""; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; background: var(--line); border-radius: 50%; }
+    .job.current::before { background: var(--blue); }
+    .job-when { font-size: 13px; color: var(--muted); }
+    .job h4 { font: 700 19px var(--display); }
+    .job .org { color: var(--blue); font-weight: 500; font-size: 14px; }
+    .job p { color: var(--muted); font-size: 15px; margin-top: 6px; }
+    .job .bullets { margin-top: 10px; }
+    .side { display: grid; gap: 26px; align-content: start; }
+    .side-card h5 { display: flex; align-items: center; gap: 8px; font: 700 16px var(--display); border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 10px; }
+    .side-card h5 svg { width: 17px; height: 17px; }
+    .side-item + .side-item { margin-top: 10px; }
+    .side-item strong { display: block; font-weight: 600; font-size: 15px; }
+    .side-item span, .side-item a { font-size: 14px; color: var(--muted); }
+
+    .contact { display: grid; grid-template-columns: 1fr 1fr; background: var(--ink); color: #fff; border-radius: 14px; overflow: hidden; }
+    .contact-info { padding: 36px; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+    .contact-info h3 { font: 700 clamp(26px, 3.4vw, 34px)/1.15 var(--display); }
+    .contact-info p { color: #c3cbe0; }
+    .channels { display: grid; gap: 8px; }
+    .channel { display: flex; align-items: center; gap: 10px; text-decoration: none; border: 1px solid #34436a; border-radius: 8px; padding: 11px 13px; min-width: 0; }
+    .channel:hover { border-color: var(--amber); }
+    .channel svg { width: 18px; height: 18px; color: var(--amber); flex: none; }
+    .channel span { font-size: 15px; overflow-wrap: anywhere; min-width: 0; }
+    .channel small { margin-left: auto; font-size: 12px; color: #9aa6c4; }
+    form.contact-form { padding: 36px; background: #172445; display: grid; gap: 14px; align-content: center; min-width: 0; }
+    label.f { display: grid; gap: 6px; font-size: 14px; }
+    input, textarea { width: 100%; background: #fff; border: 1px solid #fff; border-radius: 6px; padding: 11px 12px; font: 15px 'IBM Plex Sans'; color: var(--ink); }
+    textarea { resize: vertical; min-height: 120px; }
+    .contact .btn-primary { background: var(--amber); color: var(--ink); }
+    .form-status { min-height: 20px; font-size: 14px; color: #8fe0bd; }
+    .form-status.err { color: #ffb4b4; }
+
+    footer { padding: 28px 0 90px; color: var(--muted); font-size: 14px; }
+    footer .container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    .wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 60; display: inline-flex; align-items: center; gap: 8px; background: var(--green); color: #fff; font-weight: 600; font-size: 15px; text-decoration: none; padding: 12px 17px; border-radius: 999px; box-shadow: 0 8px 24px -8px rgba(15,27,51,.5); }
+    .wa-float svg { width: 20px; height: 20px; }
+
+    @media (max-width: 960px) {
+      .hero-grid, .career { grid-template-columns: 1fr; }
+      .services { grid-template-columns: 1fr 1fr; }
       .facts { grid-template-columns: 1fr 1fr; }
-      .fact:nth-child(2) { border-right: 0; }
-      .fact:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    }
+    @media (max-width: 860px) {
+      .case, .contact { grid-template-columns: 1fr; }
+      .case-side { border-left: 0; border-top: 1px solid var(--line); }
+      .results, .models { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 620px) {
+      .services, .principles, .facts { grid-template-columns: 1fr; }
+      .flow-arrow { display: none; }
+      .flow-steps { flex-direction: column; align-items: stretch; }
+      .hero { padding: 32px 0; }
     }
     @media (max-width: 480px) {
-      .hero { padding: 64px 0 48px; }
-      .facts { grid-template-columns: 1fr; }
-      .fact { border-right: 0; border-bottom: 1px solid var(--line); }
-      .fact:last-child { border-bottom: 0; }
+      .case-main, .case-side, .contact-info, form.contact-form { padding: 20px; }
+      .wa-float span { display: none; } .wa-float { padding: 13px; }
+      .dre div { grid-template-columns: 92px 1fr 66px; gap: 6px; font-size: 12px; }
+      .kan { grid-template-columns: 1fr; }
+      .panel { padding: 16px; }
     }
-
-    /* ---------- SEÇÕES ---------- */
-    section.block { padding: 72px 0; }
-    .sec-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 36px; flex-wrap: wrap; }
-    .sec-num { font: 500 13px var(--mono); color: var(--accent); }
-    .sec-title { font-family: var(--display); font-size: clamp(28px, 4vw, 40px); font-weight: 700; letter-spacing: -0.025em; }
-    .sec-sub { color: var(--muted); max-width: 620px; margin: -20px 0 36px; }
-
-    /* ---------- DESTAQUES ---------- */
-    .featured { display: grid; gap: 20px; }
-    .case {
-      display: grid; grid-template-columns: 1.1fr 1fr; gap: 0; position: relative;
-      border: 1px solid var(--line); border-radius: 18px; background: var(--bg-2); overflow: hidden; transition: border-color .3s;
-    }
-    .case:hover { border-color: var(--line-2); }
-    .case-main { padding: 32px; display: flex; flex-direction: column; gap: 14px; }
-    .case-side { padding: 32px; border-left: 1px solid var(--line); background: var(--surface); display: flex; flex-direction: column; gap: 14px; }
-    .case-kicker { font: 500 12px var(--mono); color: var(--accent); text-transform: uppercase; letter-spacing: .08em; display: flex; align-items: center; gap: 8px; }
-    .case-kicker svg { width: 15px; height: 15px; }
-    .case h3 { font-family: var(--display); font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
-    .case p { color: var(--muted); }
-    .case-side h4 { font: 500 12px var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .08em; }
-    .bullets { list-style: none; display: grid; gap: 10px; }
-    .bullets li { position: relative; padding-left: 20px; color: var(--text); font-size: 15px; line-height: 1.55; }
-    .bullets li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); opacity: .8; }
-    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
-    .tag { font: 500 12px var(--mono); color: var(--muted); padding: 4px 9px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--bg); }
-    .links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: auto; padding-top: 8px; }
-    .link { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; color: var(--text); text-decoration: none; border-bottom: 1px solid var(--line-2); padding-bottom: 2px; transition: .2s; }
-    .link svg { width: 15px; height: 15px; }
-    .link:hover { color: var(--accent); border-color: var(--accent); }
-    .note { font-size: 13px; color: var(--dim); font-style: italic; }
-    @media (max-width: 860px) {
-      .case { grid-template-columns: 1fr; }
-      .case-side { border-left: 0; border-top: 1px solid var(--line); }
-    }
-    @media (max-width: 480px) { .case-main, .case-side { padding: 22px; } .case h3 { font-size: 24px; } }
-
-    /* ---------- OUTROS PROJETOS ---------- */
-    .more-title { font-family: var(--display); font-size: 20px; margin: 56px 0 20px; color: var(--text); }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
-    .mini {
-      position: relative; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius);
-      background: var(--bg-2); display: flex; flex-direction: column; gap: 10px; transition: .25s;
-    }
-    .mini:hover { border-color: var(--line-2); transform: translateY(-3px); background: var(--surface); }
-    .mini-top { display: flex; justify-content: space-between; align-items: center; color: var(--accent); }
-    .mini-top svg { width: 22px; height: 22px; }
-    .mini-top .arrow { color: var(--dim); width: 18px; height: 18px; transition: .2s; }
-    .mini:hover .arrow { color: var(--accent); transform: translate(2px,-2px); }
-    .mini h5 { font-family: var(--display); font-size: 18px; font-weight: 500; }
-    .mini p { color: var(--muted); font-size: 14px; flex: 1; }
-    .mini a.stretch { position: absolute; inset: 0; border-radius: inherit; }
-
-    /* ---------- COMO TRABALHO ---------- */
-    .principles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-    .principle { padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); display: grid; grid-template-columns: auto 1fr; gap: 16px; }
-    .p-icon { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: rgba(52,211,153,.1); color: var(--accent); }
-    .p-icon svg { width: 20px; height: 20px; }
-    .principle h5 { font-family: var(--display); font-size: 18px; font-weight: 500; margin-bottom: 4px; }
-    .principle p { color: var(--muted); font-size: 15px; }
-    @media (max-width: 760px) { .principles { grid-template-columns: 1fr; } }
-
-    /* ---------- STACK ---------- */
-    .stack { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 16px; }
-    .stack-col { padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); }
-    .stack-col h5 { font: 500 12px var(--mono); color: var(--accent); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 14px; }
-    .stack-col ul { list-style: none; display: grid; gap: 8px; }
-    .stack-col li { font-size: 15px; display: flex; justify-content: space-between; gap: 8px; }
-    .stack-col li span { color: var(--dim); font: 12px var(--mono); white-space: nowrap; }
-
-    /* ---------- CARREIRA ---------- */
-    .career { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; }
-    .timeline { position: relative; }
-    .job { position: relative; padding: 0 0 36px 28px; border-left: 1px solid var(--line-2); }
-    .job:last-child { padding-bottom: 0; }
-    .job::before { content: ""; position: absolute; left: -5px; top: 6px; width: 9px; height: 9px; border-radius: 50%; background: var(--bg); border: 2px solid var(--dim); }
-    .job.current::before { border-color: var(--accent); background: var(--accent); box-shadow: 0 0 0 4px rgba(52,211,153,.15); }
-    .job-when { font: 500 12px var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .06em; }
-    .job h4 { font-family: var(--display); font-size: 20px; font-weight: 500; margin-top: 4px; }
-    .job .org { color: var(--accent-2); font-size: 14px; font-weight: 500; }
-    .job p { color: var(--muted); margin-top: 8px; font-size: 15px; }
-    .job .bullets { margin-top: 10px; }
-    .job .bullets li { color: var(--muted); font-size: 15px; }
-    .side { display: grid; gap: 16px; align-content: start; }
-    .side-card { padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); }
-    .side-card h5 { display: flex; align-items: center; gap: 8px; font: 500 12px var(--mono); color: var(--accent); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 12px; }
-    .side-card h5 svg { width: 15px; height: 15px; }
-    .side-item + .side-item { margin-top: 12px; }
-    .side-item strong { display: block; font-weight: 500; }
-    .side-item span { color: var(--muted); font-size: 14px; }
-    @media (max-width: 860px) { .career { grid-template-columns: 1fr; } }
-
-    /* ---------- CONTATO ---------- */
-    .contact {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
-      background: linear-gradient(160deg, rgba(52,211,153,.07), transparent 45%), var(--bg-2);
-    }
-    .contact-info { padding: 40px; display: flex; flex-direction: column; gap: 20px; }
-    .contact-info h3 { font-family: var(--display); font-size: clamp(28px, 4vw, 38px); letter-spacing: -0.02em; line-height: 1.1; }
-    .contact-info p { color: var(--muted); }
-    .channels { display: grid; gap: 10px; margin-top: 8px; }
-    .channel { display: flex; align-items: center; gap: 12px; text-decoration: none; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); transition: .2s; }
-    .channel:hover { border-color: var(--accent); }
-    .channel svg { width: 18px; height: 18px; color: var(--accent); flex-shrink: 0; }
-    .channel span { font-size: 15px; }
-    .channel small { margin-left: auto; color: var(--dim); font: 12px var(--mono); }
-    form.contact-form { padding: 40px; border-left: 1px solid var(--line); display: grid; gap: 14px; align-content: center; background: rgba(7,9,15,.4); }
-    label.f { display: grid; gap: 6px; font: 500 12px var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .06em; }
-    input, textarea {
-      width: 100%; background: var(--bg); border: 1px solid var(--line-2); border-radius: 10px; padding: 13px 14px;
-      color: var(--text); font: 15px 'Inter', sans-serif; transition: .2s; text-transform: none; letter-spacing: 0;
-    }
-    textarea { resize: vertical; min-height: 120px; }
-    input:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(52,211,153,.15); }
-    .form-status { font-size: 14px; min-height: 20px; color: var(--accent); }
-    .form-status.err { color: #f87171; }
-    @media (max-width: 860px) {
-      .contact { grid-template-columns: 1fr; }
-      form.contact-form { border-left: 0; border-top: 1px solid var(--line); }
-    }
-    @media (max-width: 480px) { .contact-info, form.contact-form { padding: 24px; } }
-
-    footer { border-top: 1px solid var(--line); margin-top: 72px; padding: 28px 0; color: var(--dim); font-size: 13px; }
-    footer .container { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-    footer a { color: var(--muted); text-decoration: none; }
-    footer a:hover { color: var(--accent); }
-
-    /* ---------- SERVIÇOS ---------- */
-    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .service { padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); display: flex; flex-direction: column; gap: 12px; transition: .25s; }
-    .service:hover { border-color: var(--line-2); transform: translateY(-3px); background: var(--surface); }
-    .service h3 { font-family: var(--display); font-size: 20px; font-weight: 500; letter-spacing: -0.01em; }
-    .pain { font-size: 14px; color: #fca5a5; background: rgba(248,113,113,.07); border: 1px solid rgba(248,113,113,.18); border-radius: 8px; padding: 8px 10px; }
-    .pain b { font-weight: 600; }
-    .service p { color: var(--muted); font-size: 15px; flex: 1; }
-    @media (max-width: 960px) { .services { grid-template-columns: 1fr 1fr; } }
-    @media (max-width: 620px) { .services { grid-template-columns: 1fr; } }
-
-    .flow { margin-top: 28px; padding: 24px; border: 1px dashed var(--line-2); border-radius: var(--radius); }
-    .flow-title { font: 500 12px var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 16px; }
-    .flow-steps { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-    .step { display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; border-radius: 9px; background: var(--surface); border: 1px solid var(--line); font-size: 14px; }
-    .step svg { width: 16px; height: 16px; color: var(--accent); }
-    .step.alt svg { color: #fbbf24; }
-    .flow-arrow { color: var(--dim); font: 14px var(--mono); }
-    @media (max-width: 620px) { .flow-arrow { display: none; } .flow-steps { flex-direction: column; align-items: stretch; } }
-
-    /* ---------- RESULTADOS ---------- */
-    .results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .result { padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, rgba(52,211,153,.06), transparent 60%), var(--bg-2); }
-    .result .big { font-family: var(--display); font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--accent); line-height: 1.1; }
-    .result h4 { font-family: var(--display); font-size: 18px; font-weight: 500; margin: 10px 0 6px; }
-    .result p { color: var(--muted); font-size: 15px; }
-    .nda { margin-top: 20px; display: flex; gap: 10px; align-items: flex-start; color: var(--dim); font-size: 14px; }
-    .nda svg { width: 16px; height: 16px; flex-shrink: 0; margin-top: 3px; }
-    @media (max-width: 860px) { .results { grid-template-columns: 1fr; } }
-
-    /* ---------- MODELOS ---------- */
-    .models { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .model { padding: 28px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg-2); display: flex; flex-direction: column; gap: 12px; }
-    .model.featured { border-color: rgba(52,211,153,.45); background: linear-gradient(180deg, rgba(52,211,153,.08), transparent 55%), var(--bg-2); }
-    .model .badge { align-self: flex-start; font: 500 11px var(--mono); color: var(--accent-ink); background: var(--accent); padding: 3px 8px; border-radius: 6px; text-transform: uppercase; letter-spacing: .06em; }
-    .model .n { font: 500 13px var(--mono); color: var(--dim); }
-    .model h3 { font-family: var(--display); font-size: 22px; font-weight: 500; }
-    .model p { color: var(--muted); font-size: 15px; }
-    .model .ideal { font-size: 14px; color: var(--text); padding-top: 12px; border-top: 1px solid var(--line); flex: 1; }
-    .model .ideal span { color: var(--dim); display: block; font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
-    .model .btn { justify-content: center; }
-    @media (max-width: 860px) { .models { grid-template-columns: 1fr; } }
-
-    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-
-    /* botão flutuante do WhatsApp */
-    .wa-float {
-      position: fixed; right: 20px; bottom: 20px; z-index: 60; display: inline-flex; align-items: center; gap: 8px;
-      background: #25d366; color: #062e16; font-weight: 600; font-size: 15px; text-decoration: none;
-      padding: 12px 18px 12px 14px; border-radius: 999px; box-shadow: 0 10px 30px -8px rgba(37,211,102,.55); transition: .2s;
-    }
-    .wa-float svg { width: 20px; height: 20px; }
-    .wa-float:hover { transform: translateY(-2px); }
-    @media (max-width: 480px) { .wa-float span { display: none; } .wa-float { padding: 14px; right: 16px; bottom: 16px; } }
-
-    /* revelar ao rolar */
-    .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
-    .reveal.in { opacity: 1; transform: none; }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .reveal { opacity: 1; transform: none; transition: none; }
-      .pulse { animation: none; }
-      .btn:hover, .mini:hover { transform: none; }
-    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
 </head>
 
 <body>
-<div class="bg-fx" aria-hidden="true"></div>
-
 <header class="top" id="top">
   <div class="container nav">
-    <a href="#inicio" class="brand">nicolas<b>.dev</b></a>
+    <a href="#inicio" class="brand">Nicolas<b>PLG</b></a>
     <nav class="nav-links" aria-label="Principal">
       <a href="#servicos" data-i18n="nav-services">Serviços</a>
       <a href="#projetos" data-i18n="nav-projects">Projetos</a>
@@ -353,19 +259,62 @@
   <!-- HERO -->
   <section class="hero">
     <div class="container">
-      <span class="status reveal"><span class="pulse"></span><span data-i18n="hero-status">Disponível para projetos · Dev Fullstack na Vector Soluções Digitais · Sarandi-PR</span></span>
-      <h1 class="reveal" data-i18n="hero-title">Sistemas que fazem a <span class="grad">operação rodar.</span></h1>
-      <p class="lead reveal" data-i18n="hero-lead">
+      <div class="hero-grid">
+      <div>
+      <span class="status"><span class="pulse"></span><span data-i18n="hero-status">Disponível para projetos · Dev Fullstack na Vector Soluções Digitais · Sarandi-PR</span></span>
+      <h1 class="reveal" data-i18n="hero-title">Sistemas que fazem a operação rodar.</h1>
+      <p class="lead" data-i18n="hero-lead">
         Sou o <strong>Nícolas</strong>, desenvolvedor fullstack. Trabalho em <strong>ERP em produção</strong> com PHP e Adianti, construo apps em <strong>Next.js e Node</strong> e gosto de transformar processo bagunçado em sistema simples: financeiro, Kanban, relatórios e <strong>integrações com IA</strong>.
       </p>
-      <div class="cta reveal">
+      <div class="cta">
         <a href="https://wa.me/5544997159587?text=Ol%C3%A1%20N%C3%ADcolas!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" class="btn btn-primary"><i data-lucide="message-circle"></i> <span data-i18n="cta-quote">Pedir orçamento</span></a>
         <a href="#projetos" class="btn btn-ghost"><span data-i18n="cta-projects">Ver projetos</span> <i data-lucide="arrow-down"></i></a>
         <a href="https://github.com/Nicolasplgn" target="_blank" rel="noopener" class="btn btn-ghost"><i data-lucide="github"></i> GitHub</a>
         <a href="https://www.linkedin.com/in/n%C3%ADcolas-pereira-lucas-gon%C3%A7alves-4466b5326/" target="_blank" rel="noopener" class="btn btn-ghost"><i data-lucide="linkedin"></i> LinkedIn</a>
       </div>
 
-      <div class="facts reveal">
+      </div>
+        <div class="win">
+          <div class="tabs" role="tablist" aria-label="Exemplos">
+            <button class="tab" role="tab" aria-selected="true" aria-controls="p-dre" data-i18n="tab-dre">DRE</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="p-kan" data-i18n="tab-kan">Tarefas</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="p-pdv" data-i18n="tab-pdv">Caixa</button>
+          </div>
+          <div class="panel" id="p-dre" role="tabpanel">
+            <div class="panel-title" data-i18n="d-title">Do faturamento ao lucro</div>
+            <div class="panel-note" data-i18n="demo-note">Exemplo do tipo de tela que eu construo, com dados fictícios.</div>
+            <div class="dre">
+              <div><span data-i18n="d1">Faturamento</span><i style="--x:0;--w:100%;--c:var(--blue)"></i><b>100.000</b></div>
+              <div><span data-i18n="d2">Impostos</span><i style="--x:88%;--w:12%;--c:var(--red)"></i><b>-12.000</b></div>
+              <div><span data-i18n="d3">Custos</span><i style="--x:47%;--w:41%;--c:var(--red)"></i><b>-41.000</b></div>
+              <div><span data-i18n="d4">Despesas</span><i style="--x:19%;--w:28%;--c:var(--red)"></i><b>-28.000</b></div>
+              <div><span data-i18n="d5">Lucro</span><i style="--x:0;--w:19%;--c:var(--green)"></i><b>19.000</b></div>
+            </div>
+          </div>
+          <div class="panel" id="p-kan" role="tabpanel" hidden>
+            <div class="panel-title" data-i18n="k-title">Trabalho organizado em quadro</div>
+            <div class="panel-note" data-i18n="demo-note">Exemplo do tipo de tela que eu construo, com dados fictícios.</div>
+            <div class="kan">
+              <div><h4 data-i18n="k-todo">A fazer</h4><p data-i18n="k1">Emitir boletos do mês</p><p class="w" data-i18n="k2">Ajustar relatório de vendas</p></div>
+              <div><h4 data-i18n="k-doing">Em andamento</h4><p data-i18n="k3">Integrar loja ao sistema</p></div>
+              <div><h4 data-i18n="k-done">Feito</h4><p class="g" data-i18n="k4">Conferir estoque</p><p class="g" data-i18n="k5">Enviar DRE ao cliente</p></div>
+            </div>
+          </div>
+          <div class="panel pdv" id="p-pdv" role="tabpanel" hidden>
+            <div class="panel-title" data-i18n="v-title">Venda que não para sem internet</div>
+            <div class="panel-note" data-i18n="demo-note">Exemplo do tipo de tela que eu construo, com dados fictícios.</div>
+            <table>
+              <tr><td data-i18n="v1">2 × Café torrado 500 g</td><td>39,80</td></tr>
+              <tr><td data-i18n="v2">1 × Filtro de papel</td><td>8,50</td></tr>
+              <tr><td data-i18n="v3">3 × Caneca</td><td>60,00</td></tr>
+              <tr class="total"><td>Total</td><td>R$ 108,30</td></tr>
+            </table>
+            <div class="offline" data-i18n="v-off">Sem conexão: a venda fica salva no aparelho e é enviada quando a internet voltar.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="facts">
         <div class="fact"><div class="k" data-i18n="f1-k">Hoje</div><div class="v" data-i18n="f1-v">ERP SaaS multi-tenant em produção · 3+ anos em TI</div></div>
         <div class="fact"><div class="k" data-i18n="f2-k">Stack principal</div><div class="v">PHP · TypeScript · Node · SQL</div></div>
         <div class="fact"><div class="k" data-i18n="f3-k">Diferencial</div><div class="v" data-i18n="f3-v">IA integrada ao fluxo (MCP)</div></div>
@@ -377,45 +326,45 @@
   <!-- SERVIÇOS -->
   <section class="block" id="servicos">
     <div class="container">
-      <div class="sec-head reveal"><span class="sec-num">01</span><h2 class="sec-title" data-i18n="svc-title">O que eu resolvo para a sua empresa</h2></div>
-      <p class="sec-sub reveal" data-i18n="svc-sub">Não entrego só código: entrego processo funcionando, tempo de volta para a equipe e menos custo operacional. Do levantamento de requisitos até a produção.</p>
+      <div class="sec-head"><h2 class="sec-title" data-i18n="svc-title">O que eu resolvo para a sua empresa</h2></div>
+      <p class="sec-sub" data-i18n="svc-sub">Não entrego só código: entrego processo funcionando, tempo de volta para a equipe e menos custo operacional. Do levantamento de requisitos até a produção.</p>
       <div class="services">
-        <div class="service reveal">
+        <div class="service">
           <div class="p-icon"><i data-lucide="workflow"></i></div>
           <h3 data-i18n="sv1-t">Automação de processos</h3>
           <div class="pain" data-i18n="sv1-p"><b>Dor:</b> equipe perdendo horas copiando dados entre ferramentas.</div>
           <p data-i18n="sv1-d">Fluxos que rodam sozinhos, 24/7, com n8n, webhooks e APIs. Menos trabalho braçal e zero erro de digitação.</p>
           <div class="tags"><span class="tag">n8n</span><span class="tag">Webhooks</span><span class="tag">APIs</span></div>
         </div>
-        <div class="service reveal">
+        <div class="service">
           <div class="p-icon"><i data-lucide="plug"></i></div>
           <h3 data-i18n="sv2-t">Integração de sistemas</h3>
           <div class="pain" data-i18n="sv2-p"><b>Dor:</b> sistema legado isolado das ferramentas novas.</div>
           <p data-i18n="sv2-d">Conecto SaaS e APIs modernas a bases antigas, mesmo sem documentação, com retentativa automática, logs e alertas.</p>
           <div class="tags"><span class="tag">Node.js</span><span class="tag">TypeScript</span><span class="tag">REST</span></div>
         </div>
-        <div class="service reveal">
+        <div class="service">
           <div class="p-icon"><i data-lucide="boxes"></i></div>
           <h3 data-i18n="sv3-t">Sistemas e ERP sob medida</h3>
           <div class="pain" data-i18n="sv3-p"><b>Dor:</b> empresa refém de vários SaaS caros ou de planilhas.</div>
           <p data-i18n="sv3-d">Sistema interno do jeito que a sua operação funciona: cadastros, financeiro, PDV, compras, relatórios e controle de acesso.</p>
           <div class="tags"><span class="tag">PHP · Adianti</span><span class="tag">Next.js</span><span class="tag">Docker</span></div>
         </div>
-        <div class="service reveal">
+        <div class="service">
           <div class="p-icon"><i data-lucide="bar-chart-3"></i></div>
           <h3 data-i18n="sv4-t">Dados, relatórios e BI</h3>
           <div class="pain" data-i18n="sv4-p"><b>Dor:</b> relatórios espalhados e decisão travada.</div>
           <p data-i18n="sv4-d">Consultas SQL otimizadas e painéis que se atualizam sozinhos, para decidir com o número certo na hora certa.</p>
           <div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">FastAPI</span></div>
         </div>
-        <div class="service reveal">
+        <div class="service">
           <div class="p-icon"><i data-lucide="sparkles"></i></div>
           <h3 data-i18n="sv5-t">IA aplicada ao negócio</h3>
           <div class="pain" data-i18n="sv5-p"><b>Dor:</b> quer usar IA, mas não sabe por onde começar.</div>
           <p data-i18n="sv5-d">Assistentes de IA conectados aos dados da empresa via MCP, com login e permissão, para consultar e registrar informações conversando.</p>
           <div class="tags"><span class="tag">MCP</span><span class="tag">OAuth</span><span class="tag">Claude</span></div>
         </div>
-        <div class="service reveal">
+        <div class="service">
           <div class="p-icon"><i data-lucide="monitor-smartphone"></i></div>
           <h3 data-i18n="sv6-t">Sites e landing pages</h3>
           <div class="pain" data-i18n="sv6-p"><b>Dor:</b> presença online que não gera contato.</div>
@@ -424,7 +373,7 @@
         </div>
       </div>
 
-      <div class="flow reveal">
+      <div class="flow">
         <div class="flow-title" data-i18n="flow-title">Toda integração segue o mesmo padrão resiliente</div>
         <div class="flow-steps">
           <span class="step"><i data-lucide="zap"></i> <span data-i18n="fl1">Gatilho: evento, webhook ou agenda</span></span><span class="flow-arrow">→</span>
@@ -441,43 +390,63 @@
   <!-- RESULTADOS -->
   <section class="block" id="resultados">
     <div class="container">
-      <div class="sec-head reveal"><span class="sec-num">02</span><h2 class="sec-title" data-i18n="res-title">Resultados em projetos entregues</h2></div>
+      <div class="sec-head"><h2 class="sec-title" data-i18n="res-title">Resultados em projetos entregues</h2></div>
       <div class="results">
-        <div class="result reveal">
+        <div class="result">
           <div class="big" data-i18n="r1-big">~40 h/mês</div>
           <h4 data-i18n="r1-t">Automação de workflow</h4>
           <p data-i18n="r1-d">A equipe copiava dados à mão entre ferramentas. Um fluxo 100% automático em n8n, integrado por API, eliminou esse trabalho e os erros de digitação.</p>
         </div>
-        <div class="result reveal">
+        <div class="result">
           <div class="big" data-i18n="r2-big">Legado ↔ moderno</div>
           <h4 data-i18n="r2-t">Ponte entre sistemas</h4>
           <p data-i18n="r2-d">ERP antigo e fechado, sem API. Criei um microsserviço em Node.js com fila de retentativa e monitoramento de falhas para ele conversar com as ferramentas novas.</p>
         </div>
-        <div class="result reveal">
+        <div class="result">
           <div class="big" data-i18n="r3-big">1 painel</div>
           <h4 data-i18n="r3-t">Dados centralizados e BI</h4>
           <p data-i18n="r3-d">Relatórios espalhados em várias planilhas travavam as decisões. Estruturei consultas SQL e um dashboard com dados sincronizados em tempo real.</p>
         </div>
       </div>
-      <div class="nda reveal"><i data-lucide="lock"></i><span data-i18n="nda">Parte do meu trabalho envolve regras de negócio e integrações sob sigilo contratual (NDA), por isso nem todo projeto tem link público.</span></div>
+      <div class="nda"><i data-lucide="lock"></i><span data-i18n="nda">Parte do meu trabalho envolve regras de negócio e integrações sob sigilo contratual (NDA), por isso nem todo projeto tem link público.</span></div>
     </div>
   </section>
 
   <!-- PROJETOS EM DESTAQUE -->
   <section class="block" id="projetos">
     <div class="container">
-      <div class="sec-head reveal"><span class="sec-num">03</span><h2 class="sec-title" data-i18n="projects-title">Projetos em destaque</h2></div>
-      <p class="sec-sub reveal" data-i18n="projects-sub">Sistemas que uso, mantenho ou entreguei para clientes, com o problema que resolvem e o que eu fiz em cada um.</p>
+      <div class="sec-head"><h2 class="sec-title" data-i18n="projects-title">Projetos em destaque</h2></div>
+      <p class="sec-sub" data-i18n="projects-sub">Sistemas que uso, mantenho ou entreguei para clientes, com o problema que resolvem e o que eu fiz em cada um.</p>
 
       <div class="featured">
 
+        <!-- FIN -->
+        <article class="case">
+          <div class="case-main">
+            <span class="case-kicker"><i data-lucide="line-chart"></i> <span data-i18n="fin-kicker">Sistema para escritórios de contabilidade</span></span>
+            <h3 data-i18n="fin-title">Razão Clara</h3>
+            <p data-i18n="fin-desc">A DRE da empresa em gráfico, a partir do arquivo que o sistema contábil já exporta. A contabilidade cuida de vários clientes num lugar só, e cada empresa acompanha a sua.</p>
+            <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MySQL</span><span class="tag" data-i18n="tag-xls">Excel e PDF</span><span class="tag" data-i18n="tag-tests">Testes automatizados</span></div>
+            <div class="links"><a class="link" href="https://github.com/Nicolasplgn/sistema-financeiro-hdl" target="_blank" rel="noopener"><i data-lucide="github"></i> <span data-i18n="link-code">Código</span></a></div>
+          </div>
+          <div class="case-side">
+            <h4 data-i18n="what-i-did">O que eu construí</h4>
+            <ul class="bullets">
+              <li data-i18n="fin-b1">DRE por mês, trimestre ou ano, do faturamento ao lucro, por empresa ou grupo</li>
+              <li data-i18n="fin-b2">Leitura de balancete com qualquer plano de contas, com conferência antes de gravar</li>
+              <li data-i18n="fin-b3">Acessos separados para escritório e cliente, conferidos no servidor em toda rota</li>
+              <li data-i18n="fin-b4">Extras ligados por empresa: formação de preço e controle de caixa</li>
+            </ul>
+          </div>
+        </article>
+
         <!-- PENDS -->
-        <article class="case reveal">
+        <article class="case">
           <div class="case-main">
             <span class="case-kicker"><i data-lucide="layout-grid"></i> <span data-i18n="pends-kicker">Produto próprio · em uso diário</span></span>
             <h3>Pends</h3>
             <p data-i18n="pends-desc">Meu "sistema operacional pessoal": tarefas em Kanban organizadas por módulos de vida (trabalho, faculdade, casa) e um hub financeiro completo. Tem servidor MCP próprio, então um assistente de IA consegue criar tarefas, registrar gastos e montar o resumo do dia direto no app.</p>
-            <div class="tags"><span class="tag">Next.js 16</span><span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">MCP + OAuth</span><span class="tag">Vercel Cron</span></div>
+            <div class="tags"><span class="tag">Next.js 16</span><span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">MCP + OAuth</span><span class="tag">Vercel Cron</span><span class="tag">ClickUp</span></div>
             <div class="links">
               <a class="link" href="https://pends.vercel.app" target="_blank" rel="noopener"><i data-lucide="external-link"></i> <span data-i18n="link-live">Ver no ar</span></a>
               <a class="link" href="https://github.com/Nicolasplgn/pends" target="_blank" rel="noopener"><i data-lucide="github"></i> <span data-i18n="link-code">Código</span></a>
@@ -489,18 +458,18 @@
               <li data-i18n="pends-b1">Kanban com arrastar e soltar, visão em tabela, rotinas recorrentes e alertas de prazo</li>
               <li data-i18n="pends-b2">Financeiro com Pix, boleto e cartão: parcelamento, fechamento de fatura, contas fixas e teto de gasto por módulo</li>
               <li data-i18n="pends-b3">Servidor MCP com fluxo OAuth para conectar assistentes de IA às pendências e ao caixa</li>
-              <li data-i18n="pends-b4">Dashboard analítico com relatório executivo e exportação CSV; lembretes diários via cron</li>
+              <li data-i18n="pends-b4">Relatórios e gráficos com exportação CSV, integração com o ClickUp e lembretes diários</li>
             </ul>
           </div>
         </article>
 
         <!-- WAVE -->
-        <article class="case reveal">
+        <article class="case">
           <div class="case-main">
             <span class="case-kicker"><i data-lucide="building-2"></i> <span data-i18n="wave-kicker">Trabalho · Vector Soluções Digitais</span></span>
             <h3>Wave Core ERP</h3>
             <p data-i18n="wave-desc">ERP SaaS multi-tenant (um banco por cliente) usado por empresas de varejo, serviços e clínicas veterinárias. Desenvolvo e mantenho módulos em produção num código grande e legado, onde cada alteração precisa respeitar o padrão existente e não quebrar quem depende dela.</p>
-            <div class="tags"><span class="tag">PHP 8</span><span class="tag">Adianti Framework</span><span class="tag">MySQL / MariaDB</span><span class="tag">Relatórios PDF/CSV</span><span class="tag">Webhooks</span></div>
+            <div class="tags"><span class="tag">PHP 8</span><span class="tag">Adianti Framework</span><span class="tag">MySQL / MariaDB</span><span class="tag" data-i18n="tag-rep">Relatórios PDF/CSV</span><span class="tag">Webhooks</span></div>
             <p class="note" data-i18n="wave-note">Código proprietário: sem link público.</p>
           </div>
           <div class="case-side">
@@ -514,35 +483,53 @@
           </div>
         </article>
 
-        <!-- FINANCEIRO -->
-        <article class="case reveal">
+        <!-- EU -->
+        <article class="case">
           <div class="case-main">
-            <span class="case-kicker"><i data-lucide="line-chart"></i> <span data-i18n="fin-kicker">Sistema para escritório contábil</span></span>
-            <h3 data-i18n="fin-title">Financeiro Multiempresa</h3>
-            <p data-i18n="fin-desc">Plataforma para lançar o resultado mensal de várias empresas e grupos, com consolidação automática e relatórios prontos para reunião com o cliente. Substituiu planilhas soltas por um sistema com perfis de acesso.</p>
-            <div class="tags"><span class="tag">React 19</span><span class="tag">Express 5</span><span class="tag">MySQL</span><span class="tag">JWT + bcrypt</span><span class="tag">Chart.js</span><span class="tag">jsPDF / ExcelJS</span></div>
-            <div class="links">
-              <a class="link" href="https://github.com/Nicolasplgn/sistema-financeiro-hdl" target="_blank" rel="noopener"><i data-lucide="github"></i> <span data-i18n="link-code">Código</span></a>
-            </div>
+            <span class="case-kicker"><i data-lucide="bot"></i> <span data-i18n="eu-kicker">Produto próprio</span></span>
+            <h3 data-i18n="eu-title">Eu, meu conector de IA</h3>
+            <p data-i18n="eu-desc">Um servidor MCP que dá a um assistente de IA o contexto do meu trabalho: projetos, GitHub e um perfil que dá para editar conversando.</p>
+            <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">MCP</span><span class="tag">OAuth</span><span class="tag">Vercel</span></div>
+            <p class="note" data-i18n="eu-note">Repositório privado: sem link público.</p>
           </div>
           <div class="case-side">
             <h4 data-i18n="what-i-did">O que eu construí</h4>
             <ul class="bullets">
-              <li data-i18n="fin-b1">API REST com perfis Admin, Gestor e Cliente controlando o que cada um vê e edita</li>
-              <li data-i18n="fin-b2">Cálculo de faturamento, impostos, despesas e lucro por período, consolidado por empresa ou grupo</li>
-              <li data-i18n="fin-b3">Importação de planilhas Excel com modo de conferência antes de gravar</li>
-              <li data-i18n="fin-b4">Relatórios em PDF e Excel com gráficos, além de testes automatizados no back-end</li>
+              <li data-i18n="eu-b1">Coletor no computador que envia os dados assinados para a nuvem</li>
+              <li data-i18n="eu-b2">Login OAuth aprovado pelo próprio computador</li>
+              <li data-i18n="eu-b3">Ferramentas de leitura ao vivo para quando o dado precisa ser de agora</li>
+              <li data-i18n="eu-b4">Integração com o gerenciador de tarefas, com prévia antes de criar tarefas</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- BOW -->
+        <article class="case">
+          <div class="case-main">
+            <span class="case-kicker"><i data-lucide="shield-alert"></i> <span data-i18n="bow-kicker">Empresa em formação · sou um dos fundadores</span></span>
+            <h3>Bowline</h3>
+            <p data-i18n="bow-desc">Dashboards de risco para pequenas e médias empresas, ligados aos sistemas que o cliente já usa: ERP, banco de dados, API ou planilhas.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">API</span><span class="tag" data-i18n="tag-sheets">Planilhas</span><span class="tag">Dashboards</span></div>
+            <p class="note" data-i18n="bow-note">Em fase de demonstração.</p>
+          </div>
+          <div class="case-side">
+            <h4 data-i18n="what-i-did">O que eu construí</h4>
+            <ul class="bullets">
+              <li data-i18n="bow-b1">Demonstração funcional de um painel montado sobre uma planilha</li>
+              <li data-i18n="bow-b2">API para outros sistemas enviarem dados</li>
+              <li data-i18n="bow-b3">Gráficos que filtram o painel e um modo para TV</li>
+              <li data-i18n="bow-b4">Sou responsável pelo desenvolvimento e divido análise e suporte com meu sócio</li>
             </ul>
           </div>
         </article>
 
         <!-- CARTÃO NFC -->
-        <article class="case reveal">
+        <article class="case">
           <div class="case-main">
             <span class="case-kicker"><i data-lucide="nfc"></i> <span data-i18n="nfc-kicker">Cliente · reconstrução de legado</span></span>
             <h3 data-i18n="nfc-title">Cartão de visita digital (NFC/QR)</h3>
             <p data-i18n="nfc-desc">O cliente tinha só o site compilado, sem código-fonte, e uma API com falhas sérias. Recuperei o código original a partir dos source maps, mapeei a API antiga e refiz a plataforma do zero, mantendo os links dos cartões já impressos funcionando.</p>
-            <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Node.js</span><span class="tag">Docker</span><span class="tag">nginx</span><span class="tag">Segurança</span></div>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Node.js</span><span class="tag">Docker</span><span class="tag">nginx</span><span class="tag" data-i18n="tag-sec">Segurança</span></div>
             <p class="note" data-i18n="nfc-note">Projeto de cliente: sem link público.</p>
           </div>
           <div class="case-side">
@@ -557,86 +544,82 @@
         </article>
       </div>
 
-      <h4 class="more-title reveal" data-i18n="more-title">Outros projetos</h4>
-      <div class="grid">
-        <div class="mini reveal">
+      <h4 class="more-title" data-i18n="more-title">Outros projetos</h4>
+      <div class="grid" id="moreGrid">
+        <div class="mini">
           <div class="mini-top"><i data-lucide="shopping-cart"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
           <h5>PDV Wave</h5>
-          <p data-i18n="m-pdv">Frente de caixa online que continua vendendo sem internet, guardando tudo em IndexedDB e sincronizando depois.</p>
-          <div class="tags"><span class="tag">React</span><span class="tag">IndexedDB</span><span class="tag">Offline-first</span></div>
-          <a class="stretch" href="https://github.com/sirlovani/wave_pdv" target="_blank" rel="noopener" aria-label="PDV Wave"></a>
+          <p data-i18n="m-pdv">Frente de caixa que continua vendendo sem internet: guarda as vendas em IndexedDB, sincroniza com a API e imprime em impressora térmica.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Dexie · IndexedDB</span><span class="tag">Offline-first</span></div>
+          <a class="stretch" href="https://github.com/Nicolasplgn/ProjetoPDV" target="_blank" rel="noopener" aria-label="PDV Wave"></a>
         </div>
-        <div class="mini reveal">
+        <div class="mini">
           <div class="mini-top"><i data-lucide="trophy"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
           <h5>Beach Tennis ERP</h5>
-          <p data-i18n="m-beach">Gestão de arenas de beach tennis: agendamento de quadras, clientes e controle do dia a dia.</p>
-          <div class="tags"><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag" data-i18n="tag-live">No ar</span></div>
+          <p data-i18n="m-beach">Gestão de ligas e torneios de beach tennis: jogadores, ranking, fase de grupos e chaveamento.</p>
+          <div class="tags"><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span><span class="tag">Prisma</span><span class="tag" data-i18n="tag-live">No ar</span></div>
           <a class="stretch" href="https://beach-tennis-erp.vercel.app" target="_blank" rel="noopener" aria-label="Beach Tennis ERP"></a>
         </div>
-        <div class="mini reveal">
+        <div class="mini">
           <div class="mini-top"><i data-lucide="file-bar-chart"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
           <h5 data-i18n="m-rel-title">Relatório HDL</h5>
           <p data-i18n="m-rel">Painel web de relatórios para o escritório contábil, complementar ao sistema financeiro.</p>
           <div class="tags"><span class="tag">JavaScript</span><span class="tag" data-i18n="tag-live">No ar</span></div>
           <a class="stretch" href="https://relatorio-hdl.vercel.app" target="_blank" rel="noopener" aria-label="Relatório HDL"></a>
         </div>
-        <div class="mini reveal">
+        <div class="mini">
           <div class="mini-top"><i data-lucide="dumbbell"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
           <h5 data-i18n="m-lp-title">Landing page · Personal trainer</h5>
           <p data-i18n="m-lp">Página de captação para um profissional autônomo, pensada para converter no celular.</p>
           <div class="tags"><span class="tag">Front-end</span><span class="tag">Vercel</span><span class="tag" data-i18n="tag-live">No ar</span></div>
-          <a class="stretch" href="https://landing-page-personal-chi.vercel.app" target="_blank" rel="noopener" aria-label="Landing page"></a>
+          <a class="stretch" href="https://lucas-gabriel-personal.vercel.app" target="_blank" rel="noopener" aria-label="Landing page"></a>
         </div>
-        <div class="mini reveal">
-          <div class="mini-top"><i data-lucide="kanban"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
-          <h5>Kanban API</h5>
-          <p data-i18n="m-kanban">API REST com autenticação JWT, CRUD completo e relatórios automáticos.</p>
-          <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">JWT</span></div>
-          <a class="stretch" href="https://github.com/Nicolasplgn" target="_blank" rel="noopener" aria-label="Kanban API"></a>
-        </div>
-        <div class="mini reveal">
-          <div class="mini-top"><i data-lucide="calendar-days"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
-          <h5 data-i18n="m-agenda-title">Agenda de Reuniões</h5>
-          <p data-i18n="m-agenda">Reserva de salas de reunião com controle de horários e atas.</p>
-          <div class="tags"><span class="tag">Java</span><span class="tag">Spring</span></div>
-          <a class="stretch" href="https://github.com/Nicolasplgn/Sistema-de-Agenda-de-Reuni-es" target="_blank" rel="noopener" aria-label="Agenda"></a>
-        </div>
-        <div class="mini reveal">
+        <div class="mini">
           <div class="mini-top"><i data-lucide="package-search"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
           <h5 data-i18n="m-walcle-title">Walcle / Hadoli · Compras</h5>
           <p data-i18n="m-walcle">ERP de gestão de compras e fornecedores feito sob medida para um cliente.</p>
           <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag" data-i18n="tag-live">No ar</span></div>
           <a class="stretch" href="https://walcle-hadoli-app.vercel.app" target="_blank" rel="noopener" aria-label="Walcle Hadoli"></a>
         </div>
-        <div class="mini reveal">
+        <div class="mini">
+          <div class="mini-top"><i data-lucide="kanban"></i></div>
+          <h5>Kanban API</h5>
+          <p data-i18n="m-kanban">API REST com autenticação JWT, CRUD completo e relatórios automáticos.</p>
+          <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">JWT</span></div>
+        </div>
+        <div class="mini">
+          <div class="mini-top"><i data-lucide="calendar-days"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
+          <h5 data-i18n="m-agenda-title">Agenda de Reuniões</h5>
+          <p data-i18n="m-agenda">Reserva de salas de reunião com controle de horários e atas.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Express</span></div>
+          <a class="stretch" href="https://github.com/Nicolasplgn/Sistema-de-Agenda-de-Reuni-es" target="_blank" rel="noopener" aria-label="Agenda"></a>
+        </div>
+        <div class="mini">
           <div class="mini-top"><i data-lucide="rocket"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
           <h5>NASA Omni-Gateway</h5>
           <p data-i18n="m-nasa">Gateway em FastAPI que intermedeia todas as chamadas entre um painel web e as APIs oficiais da NASA, sem expor a chave no navegador.</p>
           <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">APIs</span></div>
           <a class="stretch" href="https://github.com/Nicolasplg29/Trab_API" target="_blank" rel="noopener" aria-label="NASA Omni-Gateway"></a>
         </div>
-        <div class="mini reveal">
-          <div class="mini-top"><i data-lucide="book-open"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
+        <div class="mini">
+          <div class="mini-top"><i data-lucide="book-open"></i></div>
           <h5 data-i18n="m-lib-title">Livraria Digital</h5>
           <p data-i18n="m-lib">Gerenciamento de livros, autores e avaliações com arquitetura em módulos.</p>
           <div class="tags"><span class="tag">NestJS</span><span class="tag">TypeORM</span><span class="tag">TypeScript</span></div>
-          <a class="stretch" href="https://github.com/Nicolasplg29" target="_blank" rel="noopener" aria-label="Livraria Digital"></a>
         </div>
-        <div class="mini reveal">
-          <div class="mini-top"><i data-lucide="life-buoy"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
+        <div class="mini">
+          <div class="mini-top"><i data-lucide="life-buoy"></i></div>
           <h5 data-i18n="m-sup-title">Sistema de Suporte</h5>
           <p data-i18n="m-sup">API REST para registrar e acompanhar incidentes e operações de TI.</p>
           <div class="tags"><span class="tag">Node.js</span><span class="tag">API REST</span></div>
-          <a class="stretch" href="https://github.com/Nicolasplg29" target="_blank" rel="noopener" aria-label="Sistema de Suporte"></a>
         </div>
-        <div class="mini reveal">
-          <div class="mini-top"><i data-lucide="key-round"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
+        <div class="mini">
+          <div class="mini-top"><i data-lucide="key-round"></i></div>
           <h5 data-i18n="m-pass-title">Gerador de Senhas</h5>
           <p data-i18n="m-pass">Geração segura de credenciais, coberta por testes automatizados.</p>
           <div class="tags"><span class="tag">Java</span><span class="tag">JUnit</span><span class="tag">Maven</span></div>
-          <a class="stretch" href="https://github.com/Nicolasplg29" target="_blank" rel="noopener" aria-label="Gerador de Senhas"></a>
         </div>
-        <div class="mini reveal">
+        <div class="mini">
           <div class="mini-top"><i data-lucide="graduation-cap"></i><i data-lucide="arrow-up-right" class="arrow"></i></div>
           <h5 data-i18n="m-acad-title">Projetos acadêmicos</h5>
           <p data-i18n="m-acad">Estruturas de dados, POO, sistema bancário, controle de veículos e automação com n8n, no meu segundo GitHub.</p>
@@ -644,34 +627,33 @@
           <a class="stretch" href="https://github.com/Nicolasplg29" target="_blank" rel="noopener" aria-label="GitHub acadêmico"></a>
         </div>
       </div>
+      <button type="button" class="btn btn-ghost more-btn" id="moreBtn" aria-expanded="false" aria-controls="moreGrid" data-i18n="more-all">Ver todos os projetos</button>
     </div>
   </section>
 
   <!-- MODELOS DE ATUAÇÃO -->
   <section class="block" id="modelos">
     <div class="container">
-      <div class="sec-head reveal"><span class="sec-num">04</span><h2 class="sec-title" data-i18n="mod-title">Como podemos trabalhar juntos</h2></div>
-      <p class="sec-sub reveal" data-i18n="mod-sub">Você escolhe o formato que cabe no momento da empresa. Escopo, prazo e valor combinados antes de começar.</p>
+      <div class="sec-head"><h2 class="sec-title" data-i18n="mod-title">Como podemos trabalhar juntos</h2></div>
+      <p class="sec-sub" data-i18n="mod-sub">Você escolhe o formato que cabe no momento da empresa. Escopo, prazo e valor combinados antes de começar.</p>
       <div class="models">
-        <div class="model reveal">
-          <span class="n">01</span>
+        <div class="model">
           <h3 data-i18n="md1-t">Diagnóstico inicial</h3>
           <p data-i18n="md1-d">Mapeio gargalos, tarefas manuais e sistemas que não conversam, e entrego um plano claro de automação e integração.</p>
-          <div class="ideal"><span data-i18n="ideal">Ideal para</span><span data-i18n="md1-i" style="all:unset">Quem sabe que perde tempo, mas não sabe por onde começar.</span></div>
+          <div class="ideal"><span data-i18n="ideal">Ideal para</span><span data-i18n="md1-i">Quem sabe que perde tempo, mas não sabe por onde começar.</span></div>
           <a class="btn btn-ghost" href="https://wa.me/5544997159587?text=Ol%C3%A1%20N%C3%ADcolas!%20Quero%20um%20diagn%C3%B3stico%20dos%20processos%20da%20minha%20empresa." target="_blank" rel="noopener"><span data-i18n="md-cta">Quero esse</span> <i data-lucide="arrow-right"></i></a>
         </div>
-        <div class="model featured reveal">
-          <span class="badge" data-i18n="md-badge">Mais pedido</span>
+        <div class="model featured">
+          <span class="badge" data-i18n="md-badge">Recomendado</span>
           <h3 data-i18n="md2-t">Projeto pontual</h3>
           <p data-i18n="md2-d">Escopo fechado para uma automação, dashboard, API, landing page ou sistema. Entregas validadas a cada etapa, sem surpresa no final.</p>
-          <div class="ideal"><span data-i18n="ideal">Ideal para</span><span data-i18n="md2-i" style="all:unset">Quem já sabe o problema e quer ele resolvido.</span></div>
+          <div class="ideal"><span data-i18n="ideal">Ideal para</span><span data-i18n="md2-i">Quem já sabe o problema e quer ele resolvido.</span></div>
           <a class="btn btn-primary" href="https://wa.me/5544997159587?text=Ol%C3%A1%20N%C3%ADcolas!%20Tenho%20um%20projeto%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><span data-i18n="md-cta">Quero esse</span> <i data-lucide="arrow-right"></i></a>
         </div>
-        <div class="model reveal">
-          <span class="n">03</span>
+        <div class="model">
           <h3 data-i18n="md3-t">Parceria contínua</h3>
           <p data-i18n="md3-d">Braço técnico recorrente para integrações, back-end, relatórios e evolução do sistema que já existe.</p>
-          <div class="ideal"><span data-i18n="ideal">Ideal para</span><span data-i18n="md3-i" style="all:unset">Empresas que precisam de TI sem montar uma equipe.</span></div>
+          <div class="ideal"><span data-i18n="ideal">Ideal para</span><span data-i18n="md3-i">Empresas que precisam de TI sem montar uma equipe.</span></div>
           <a class="btn btn-ghost" href="https://wa.me/5544997159587?text=Ol%C3%A1%20N%C3%ADcolas!%20Quero%20conversar%20sobre%20uma%20parceria%20cont%C3%ADnua." target="_blank" rel="noopener"><span data-i18n="md-cta">Quero esse</span> <i data-lucide="arrow-right"></i></a>
         </div>
       </div>
@@ -681,29 +663,29 @@
   <!-- COMO TRABALHO -->
   <section class="block" id="como-trabalho">
     <div class="container">
-      <div class="sec-head reveal"><span class="sec-num">05</span><h2 class="sec-title" data-i18n="how-title">Como eu trabalho</h2></div>
+      <div class="sec-head"><h2 class="sec-title" data-i18n="how-title">Como eu trabalho</h2></div>
       <div class="principles">
-        <div class="principle reveal">
+        <div class="principle">
           <div class="p-icon"><i data-lucide="scan-search"></i></div>
           <div><h5 data-i18n="p1-t">Leio antes de mexer</h5><p data-i18n="p1-d">Em sistema legado, entendo o arquivo inteiro e os vizinhos antes de alterar. Sigo o padrão que já existe em vez de impor o meu.</p></div>
         </div>
-        <div class="principle reveal">
+        <div class="principle">
           <div class="p-icon"><i data-lucide="shield-check"></i></div>
           <div><h5 data-i18n="p2-t">Entrega pequena e segura</h5><p data-i18n="p2-d">Mudo só o que foi pedido, não mexo no que já foi testado e reviso o impacto antes de entregar. Produção não é lugar de surpresa.</p></div>
         </div>
-        <div class="principle reveal">
+        <div class="principle">
           <div class="p-icon"><i data-lucide="sparkles"></i></div>
           <div><h5 data-i18n="p3-t">IA como ferramenta de engenharia</h5><p data-i18n="p3-d">Uso Claude Code com skills e agentes de revisão que eu mesmo escrevi para o projeto, e integro IA aos meus sistemas via MCP.</p></div>
         </div>
-        <div class="principle reveal">
+        <div class="principle">
           <div class="p-icon"><i data-lucide="notebook-pen"></i></div>
           <div><h5 data-i18n="p4-t">Documento o que importa</h5><p data-i18n="p4-d">Mantenho changelog, contexto do projeto e regras de entrega atualizados, para quem vier depois (inclusive eu) não perder tempo.</p></div>
         </div>
-        <div class="principle reveal">
+        <div class="principle">
           <div class="p-icon"><i data-lucide="lock-keyhole"></i></div>
           <div><h5 data-i18n="p5-t">Segurança por padrão</h5><p data-i18n="p5-d">Login com JWT ou OAuth, validação de toda entrada e credenciais fora do código. Segurança não é etapa extra, é parte da entrega.</p></div>
         </div>
-        <div class="principle reveal">
+        <div class="principle">
           <div class="p-icon"><i data-lucide="eye"></i></div>
           <div><h5 data-i18n="p6-t">Entrega transparente</h5><p data-i18n="p6-d">Você acompanha o progresso e valida cada etapa. Nada de sumir por semanas e aparecer com algo diferente do combinado.</p></div>
         </div>
@@ -714,25 +696,25 @@
   <!-- STACK -->
   <section class="block" id="stack">
     <div class="container">
-      <div class="sec-head reveal"><span class="sec-num">06</span><h2 class="sec-title" data-i18n="stack-title">Ferramentas</h2></div>
+      <div class="sec-head"><h2 class="sec-title" data-i18n="stack-title">Ferramentas</h2></div>
       <div class="stack">
-        <div class="stack-col reveal">
+        <div class="stack-col">
           <h5>Back-end</h5>
           <ul><li>PHP 8 <span>Adianti</span></li><li>Node.js <span>Express</span></li><li>Java <span>Spring Boot</span></li><li>NestJS</li><li>Python <span>FastAPI</span></li><li>C</li><li data-i18n="s-rest">APIs REST</li></ul>
         </div>
-        <div class="stack-col reveal">
+        <div class="stack-col">
           <h5>Front-end</h5>
           <ul><li>React <span>19</span></li><li>Next.js <span>App Router</span></li><li>TypeScript</li><li>Tailwind CSS</li></ul>
         </div>
-        <div class="stack-col reveal">
+        <div class="stack-col">
           <h5 data-i18n="s-data">Dados</h5>
           <ul><li>MySQL / MariaDB</li><li>PostgreSQL <span>Prisma</span></li><li>Oracle SQL</li><li>SQLite · IndexedDB</li><li>Power BI</li><li data-i18n="s-excel">Excel avançado</li></ul>
         </div>
-        <div class="stack-col reveal">
+        <div class="stack-col">
           <h5 data-i18n="s-auto">Automação</h5>
           <ul><li>n8n</li><li>Webhooks</li><li>Slack API</li><li data-i18n="s-bots">Robôs de atendimento <span>DigSac</span></li></ul>
         </div>
-        <div class="stack-col reveal">
+        <div class="stack-col">
           <h5 data-i18n="s-infra">Infra e IA</h5>
           <ul><li>Linux · nginx</li><li>Docker</li><li>Vercel · Git</li><li>Claude Code · MCP</li><li>GitHub Copilot</li></ul>
         </div>
@@ -743,11 +725,11 @@
   <!-- CARREIRA -->
   <section class="block" id="carreira">
     <div class="container">
-      <div class="sec-head reveal"><span class="sec-num">07</span><h2 class="sec-title" data-i18n="career-title">Carreira</h2></div>
+      <div class="sec-head"><h2 class="sec-title" data-i18n="career-title">Carreira</h2></div>
       <div class="career">
         <div class="timeline">
-          <div class="job current reveal">
-            <div class="job-when" data-i18n="j1-when">Jun 2025 — atual</div>
+          <div class="job current">
+            <div class="job-when" data-i18n="j1-when">Mai 2025 — atual</div>
             <h4 data-i18n="j1-role">Analista de Processos de TI e Desenvolvedor</h4>
             <div class="org">Vector Soluções Digitais</div>
             <ul class="bullets">
@@ -757,20 +739,25 @@
               <li data-i18n="j1-b4">Atuação do levantamento de requisitos até a produção: ERP, PDV, dashboards financeiros e APIs REST</li>
             </ul>
           </div>
-          <div class="job reveal">
+          <div class="job">
             <div class="job-when" data-i18n="j2-when">Fev 2025 — Jun 2025</div>
             <h4 data-i18n="j2-role">Analista de Suporte Web</h4>
             <div class="org">SG Sistemas</div>
             <p data-i18n="j2-d">Suporte técnico a sistemas web, configuração e monitoramento de servidores Linux, análise de logs e apoio a integrações.</p>
           </div>
-          <div class="job reveal">
-            <div class="job-when">2023 — 2024</div>
+          <div class="job">
+            <div class="job-when" data-i18n="j3-when">Nov 2023 — Jan 2025</div>
             <h4 data-i18n="j3-role">Chefe da Divisão de Informática</h4>
             <div class="org" data-i18n="j3-org">Prefeitura de Sarandi</div>
             <p data-i18n="j3-d">Liderança da área de TI do município: infraestrutura, redes, sistemas internos e suporte aos setores.</p>
           </div>
-          <div class="job reveal">
-            <div class="job-when">2021 — 2023</div>
+          <div class="job">
+            <div class="job-when" data-i18n="j5-when">Jan 2023 — Out 2023</div>
+            <h4 data-i18n="j5-role">Estagiário</h4>
+            <div class="org" data-i18n="j3-org">Prefeitura de Sarandi</div>
+          </div>
+          <div class="job">
+            <div class="job-when" data-i18n="j4-when">Jan 2021 — Nov 2022</div>
             <h4 data-i18n="j4-role">Auxiliar de Escritório</h4>
             <div class="org" data-i18n="j4-org">TCCC · transporte coletivo</div>
             <p data-i18n="j4-d">Rotinas administrativas e melhorias de processos internos com planilhas e automações no Office.</p>
@@ -778,32 +765,32 @@
         </div>
 
         <aside class="side">
-          <div class="side-card reveal">
+          <div class="side-card">
             <h5><i data-lucide="graduation-cap"></i> <span data-i18n="edu-t">Formação</span></h5>
-            <div class="side-item"><strong data-i18n="edu-deg">Engenharia de Software</strong><span>UniCV · 2023 — 2026</span></div>
+            <div class="side-item"><strong data-i18n="edu-deg">Engenharia de Software</strong><span data-i18n="edu-when">UniCV · conclusão prevista em 2027</span></div>
           </div>
-          <div class="side-card reveal">
+          <div class="side-card">
             <h5><i data-lucide="languages"></i> <span data-i18n="lang-t">Idiomas</span></h5>
             <div class="side-item"><strong data-i18n="lang-pt">Português</strong><span data-i18n="lang-native">Nativo</span></div>
             <div class="side-item"><strong data-i18n="lang-en">Inglês</strong><span data-i18n="lang-adv">Avançado (CCAA / Fisk)</span></div>
           </div>
-          <div class="side-card reveal">
+          <div class="side-card">
             <h5><i data-lucide="award"></i> <span data-i18n="cert-t">Cursos</span></h5>
             <div class="side-item"><strong data-i18n="cert-ia">Soluções de IA no GitHub</strong><span>Fundação Bradesco · 15 h · 2026</span></div>
             <div class="side-item"><strong data-i18n="cert-bd">Administrando Banco de Dados</strong><span>Fundação Bradesco · 15 h · 2026</span></div>
             <div class="side-item"><strong data-i18n="cert-bi">Análise de Dados no Power BI</strong><span>Fundação Bradesco · 4 h · 2026</span></div>
             <div class="side-item"><strong data-i18n="cert-excel">Trilha Microsoft Excel 2016</strong><span data-i18n="cert-excel-d">Fundação Bradesco · 65 h · básico ao avançado · 2026</span></div>
-            <div class="side-item"><strong data-i18n="cert-py">Curso de Python 3</strong><span>141,5 h</span></div>
-            <div class="side-item"><strong data-i18n="cert-java">Java Completo: POO + Projetos</strong><span>Udemy · 54 h</span></div>
-            <div class="side-item"><strong data-i18n="cert-php">PHP Básico</strong><span>40 h</span></div>
-            <div class="side-item"><strong data-i18n="cert-cc">Claude Code do Zero ao Avançado: MCP, Skills, Hooks e Rules</strong><span>Udemy · 5,5 h</span></div>
+            <div class="side-item"><strong data-i18n="cert-py">Curso de Python 3</strong><span>Udemy · 141,5 h · <a href="https://ude.my/UC-ffbbad93-7286-41aa-b8a9-29d5ad0a5482" target="_blank" rel="noopener" data-i18n="cert-link">ver certificado</a></span></div>
+            <div class="side-item"><strong data-i18n="cert-java">Java Completo: POO + Projetos</strong><span>Udemy · 54 h · <a href="https://ude.my/UC-851e2ba0-db77-4980-8ac8-402d93d79ba7" target="_blank" rel="noopener" data-i18n="cert-link">ver certificado</a></span></div>
+            <div class="side-item"><strong data-i18n="cert-php">PHP Básico</strong><span>Curso em Vídeo · 40 h</span></div>
+            <div class="side-item"><strong data-i18n="cert-cc">Claude Code do Zero ao Avançado: MCP, Skills, Hooks e Rules</strong><span>Udemy · 5,5 h · <a href="https://ude.my/UC-a2e467ef-b97a-4544-bbc8-12077207b145" target="_blank" rel="noopener" data-i18n="cert-link">ver certificado</a></span></div>
             <div class="side-item"><strong>Udemy</strong><span data-i18n="cert-udemy">Java completo, MySQL e desenvolvimento web</span></div>
           </div>
-          <div class="side-card reveal">
+          <div class="side-card">
             <h5><i data-lucide="book-open-check"></i> <span data-i18n="now-t">Estudando agora</span></h5>
             <div class="chips"><span class="tag" data-i18n="now-1">IA aplicada ao desenvolvimento</span><span class="tag">Claude Code · MCP</span><span class="tag">GitHub Copilot</span><span class="tag">Power BI</span><span class="tag" data-i18n="now-2">Segurança e auditoria de sistemas</span></div>
           </div>
-          <div class="side-card reveal">
+          <div class="side-card">
             <h5><i data-lucide="user-check"></i> <span data-i18n="soft-t">Soft skills</span></h5>
             <div class="chips"><span class="tag" data-i18n="soft-1">Liderança</span><span class="tag" data-i18n="soft-2">Comunicação</span><span class="tag" data-i18n="soft-3">Criatividade</span><span class="tag" data-i18n="soft-4">Proatividade</span><span class="tag">Scrum</span></div>
           </div>
@@ -815,9 +802,8 @@
   <!-- CONTATO -->
   <section class="block" id="contato">
     <div class="container">
-      <div class="contact reveal">
+      <div class="contact">
         <div class="contact-info">
-          <span class="sec-num">08</span>
           <h3 data-i18n="contact-title">Tem um processo que precisa virar sistema?</h3>
           <p data-i18n="contact-sub">Estou aberto a projetos freelance e a novas oportunidades. Respondo rápido pelo WhatsApp ou e-mail.</p>
           <div class="channels">
@@ -853,6 +839,28 @@
 
 <script>
   const en = {
+    'tag-sec': 'Security',
+    'tag-rep': 'PDF/CSV reports',
+    'tag-sheets': 'Spreadsheets',
+    'tag-tests': 'Automated tests',
+    'tag-xls': 'Excel and PDF',
+    'tab-dre': 'P&L', 'tab-kan': 'Tasks', 'tab-pdv': 'Checkout',
+    'd-title': 'From revenue to profit', 'demo-note': 'Example of the kind of screen I build, with made-up data.',
+    'd1': 'Revenue', 'd2': 'Taxes', 'd3': 'Costs', 'd4': 'Expenses', 'd5': 'Profit',
+    'k-title': 'Work organized on a board', 'k-todo': 'To do', 'k-doing': 'Doing', 'k-done': 'Done',
+    'k1': 'Issue this month\'s invoices', 'k2': 'Fix the sales report', 'k3': 'Connect the store to the system', 'k4': 'Check inventory', 'k5': 'Send P&L to client',
+    'v-title': 'Sales that don\'t stop without internet', 'v1': '2 × Roasted coffee 500 g', 'v2': '1 × Paper filter', 'v3': '3 × Mug',
+    'v-off': 'Offline: the sale is saved on the device and sent when the connection returns.',
+    'eu-kicker': 'Own product', 'eu-title': 'Eu, my AI connector',
+    'eu-desc': 'An MCP server that gives an AI assistant the context of my work: projects, GitHub and a profile you can edit by chatting.',
+    'eu-note': 'Private repository: no public link.',
+    'eu-b1': 'A collector on my computer that sends signed data to the cloud', 'eu-b2': 'OAuth login approved by the computer itself',
+    'eu-b3': 'Live read tools for when the data has to be current', 'eu-b4': 'Task manager integration, with a preview before creating tasks',
+    'bow-kicker': 'Company in the making · co-founder', 'bow-desc': 'Risk dashboards for small and medium businesses, connected to the systems they already use: ERP, database, API or spreadsheets.',
+    'bow-note': 'In demo stage.', 'bow-b1': 'Working demo of a dashboard built on a spreadsheet', 'bow-b2': 'API for other systems to send data',
+    'bow-b3': 'Charts that filter the dashboard and a TV mode', 'bow-b4': 'I own development and share analysis and support with my co-founder',
+    'more-all': 'See all projects', 'j3-when': 'Nov 2023 — Jan 2025', 'j4-when': 'Jan 2021 — Nov 2022', 'j5-when': 'Jan 2023 — Oct 2023', 'j5-role': 'Intern',
+    'edu-when': 'UniCV · expected graduation 2027', 'cert-link': 'view certificate',
     'nav-services': 'Services', 'cta-quote': 'Get a quote', 'wa-float': 'Talk to me',
     'svc-title': 'What I solve for your business',
     'svc-sub': 'I don\'t just ship code: I deliver working processes, time back for your team and lower operating costs. From requirements to production.',
@@ -893,7 +901,7 @@
     'md2-i': 'Those who already know the problem and want it solved.',
     'md3-t': 'Ongoing partnership', 'md3-d': 'A recurring technical partner for integrations, back-end, reports and evolving the system you already have.',
     'md3-i': 'Companies that need IT without building a team.',
-    'ideal': 'Ideal for', 'md-cta': 'I want this', 'md-badge': 'Most requested',
+    'ideal': 'Ideal for', 'md-cta': 'I want this', 'md-badge': 'Recommended',
     'p5-t': 'Secure by default', 'p5-d': 'JWT or OAuth login, every input validated and credentials kept out of the code. Security isn\'t an extra step, it\'s part of the delivery.',
     'p6-t': 'Transparent delivery', 'p6-d': 'You follow the progress and approve each stage. No disappearing for weeks and showing up with something other than agreed.',
     's-excel': 'Advanced Excel', 's-auto': 'Automation', 's-bots': 'Support bots <span>DigSac</span>',
@@ -904,7 +912,7 @@
     'soft-t': 'Soft skills', 'soft-1': 'Leadership', 'soft-2': 'Communication', 'soft-3': 'Creativity', 'soft-4': 'Proactivity',
     'nav-projects': 'Projects', 'nav-how': 'How I work', 'nav-career': 'Career', 'nav-contact': 'Contact',
     'hero-status': 'Available for projects · Fullstack Dev at Vector Soluções Digitais · Brazil',
-    'hero-title': 'Software that keeps <span class="grad">operations running.</span>',
+    'hero-title': 'Software that keeps operations running.',
     'hero-lead': 'I\'m <strong>Nícolas</strong>, a fullstack developer. I work on a <strong>production ERP</strong> with PHP and Adianti, build apps with <strong>Next.js and Node</strong>, and enjoy turning messy processes into simple systems: finance, Kanban, reporting and <strong>AI integrations</strong>.',
     'cta-projects': 'See projects',
     'f1-k': 'Today', 'f1-v': 'Multi-tenant SaaS ERP in production · 3+ years in IT',
@@ -918,7 +926,7 @@
     'pends-b1': 'Drag-and-drop Kanban, table view, recurring routines and due-date alerts',
     'pends-b2': 'Finance with Pix, bank slip and credit card: installments, statement closing, fixed bills and spending caps per module',
     'pends-b3': 'MCP server with an OAuth flow to connect AI assistants to tasks and cash flow',
-    'pends-b4': 'Analytics dashboard with executive report and CSV export; daily reminders via cron',
+    'pends-b4': 'Reports and charts with CSV export, ClickUp integration and daily reminders',
     'wave-kicker': 'Work · Vector Soluções Digitais',
     'wave-desc': 'Multi-tenant SaaS ERP (one database per client) used by retail, service companies and veterinary clinics. I build and maintain production modules in a large legacy codebase where every change must follow existing patterns and not break its dependents.',
     'wave-note': 'Proprietary code: no public link.',
@@ -926,12 +934,12 @@
     'wave-b2': 'Standardized listings, filters and reports across modules, with per-branch access control',
     'wave-b3': 'Pre-delivery review routine (lint, encoding, impact on dependent screens)',
     'wave-b4': 'Migration and compatibility across framework versions (Adianti 7.5 → 8.6)',
-    'fin-kicker': 'System for an accounting firm', 'fin-title': 'Multi-company Finance',
-    'fin-desc': 'Platform to record the monthly results of many companies and groups, with automatic consolidation and reports ready for client meetings. Replaced scattered spreadsheets with a role-based system.',
-    'fin-b1': 'REST API with Admin, Manager and Client roles controlling what each one sees and edits',
-    'fin-b2': 'Revenue, tax, expense and profit calculation per period, consolidated by company or group',
-    'fin-b3': 'Excel spreadsheet import with a dry-run check before saving',
-    'fin-b4': 'PDF and Excel reports with charts, plus automated back-end tests',
+    'fin-kicker': 'System for accounting firms', 'fin-title': 'Razão Clara',
+    'fin-desc': 'The company\'s P&L as charts, built from the file the accounting software already exports. The firm manages many clients in one place, and each company follows its own.',
+    'fin-b1': 'P&L by month, quarter or year, from revenue to profit, by company or group',
+    'fin-b2': 'Reads trial balances with any chart of accounts, with a review step before saving',
+    'fin-b3': 'Separate access for firm and client, checked on the server on every route',
+    'fin-b4': 'Per-company extras: pricing and cash flow control',
     'nfc-kicker': 'Client · legacy rebuild', 'nfc-title': 'Digital business card (NFC/QR)',
     'nfc-desc': 'The client only had the compiled site, no source code, and an API with serious flaws. I recovered the original code from source maps, mapped the old API and rebuilt the platform from scratch, keeping already-printed card links working.',
     'nfc-note': 'Client project: no public link.',
@@ -940,8 +948,8 @@
     'nfc-b3': 'Importer that migrates the old SQLite database and converts passwords to secure hashes',
     'nfc-b4': 'Two deploy targets: plain PHP hosting or Node in a Docker container',
     'more-title': 'Other projects',
-    'm-pdv': 'Online point of sale that keeps selling without internet, storing everything in IndexedDB and syncing later.',
-    'm-beach': 'Management for beach tennis arenas: court booking, customers and day-to-day control.',
+    'm-pdv': 'Point of sale that keeps selling offline: stores sales in IndexedDB, syncs with the API and prints on thermal printers.',
+    'm-beach': 'Beach tennis league and tournament management: players, ranking, group stage and brackets.',
     'm-rel-title': 'HDL Reports', 'm-rel': 'Web reporting dashboard for the accounting firm, complementing the finance system.',
     'm-lp-title': 'Landing page · Personal trainer', 'm-lp': 'Lead-capture page for an independent professional, designed to convert on mobile.',
     'm-kanban': 'REST API with JWT authentication, full CRUD and automatic reports.',
@@ -953,7 +961,7 @@
     'p4-t': 'Document what matters', 'p4-d': 'I keep changelogs, project context and delivery rules up to date so whoever comes next (me included) doesn\'t waste time.',
     'stack-title': 'Tools', 's-rest': 'REST APIs', 's-data': 'Data', 's-infra': 'Infra & AI',
     'career-title': 'Career',
-    'j1-when': 'Jun 2025 — present', 'j1-role': 'IT Process Analyst & Developer',
+    'j1-when': 'May 2025 — present', 'j1-role': 'IT Process Analyst & Developer',
     'j1-b1': 'Building Wave ERP modules in PHP with Adianti Framework, including the veterinary clinic module',
     'j1-b2': 'Process analysis and automation in Tareffa, cutting manual work in internal workflows',
     'j1-b3': 'Building and maintaining automated support bots on DigSac',
@@ -1004,19 +1012,21 @@
   toggle.addEventListener('click', () => setLang(lang === 'pt' ? 'en' : 'pt'));
   setLang(lang);
 
-  // borda do header ao rolar
-  const header = document.getElementById('top');
-  addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 8), { passive: true });
+  // abas do exemplo
+  const tabs = [...document.querySelectorAll('.tab')];
+  tabs.forEach(t => t.addEventListener('click', () => tabs.forEach(o => {
+    const on = o === t;
+    o.setAttribute('aria-selected', on);
+    document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
+  })));
 
-  // revelar ao rolar
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-  } else {
-    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
-  }
+  // ver todos os projetos
+  const moreBtn = document.getElementById('moreBtn');
+  moreBtn.addEventListener('click', () => {
+    document.getElementById('moreGrid').classList.add('open');
+    moreBtn.setAttribute('aria-expanded', 'true');
+    moreBtn.hidden = true;
+  });
 
   // formulário sem sair da página
   const form = document.getElementById('contactForm');
